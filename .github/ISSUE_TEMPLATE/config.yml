@@ -1,0 +1,11 @@
+﻿blank_issues_enabled: false
+contact_links:
+  - name: Lost License Key Recovery
+    url: https://exportr.averixforge.com/recover
+    about: Automatically re-send your Exportr Pro license key to your purchase email.
+  - name: Billing, Refunds & Private Support
+    url: https://exportr.averixforge.com/support
+    about: Contact support@averixforge.com for private help, receipts, or refunds (do not post license keys or private chats on GitHub).
+  - name: Q&A and General Ideas (Discussions)
+    url: https://github.com/averixforge/exportr/discussions
+    about: Ask questions or discuss ideas with other Exportr users.

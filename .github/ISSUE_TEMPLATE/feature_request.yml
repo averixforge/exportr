@@ -1,0 +1,29 @@
+﻿name: Feature request
+description: Suggest a new AI platform, export format, theme, or workflow improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - New AI Platform (e.g., Perplexity, Grok, DeepSeek, Copilot)
+        - Export Format / Styling (PDF, Word, Obsidian, Markdown, etc.)
+        - Context Handoff
+        - Turn Selection / Filtering
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or pain point would this solve?
+      placeholder: Describe what you are trying to do today and where it gets tedious.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed behavior (optional)
+      placeholder: How would you like Exportr to handle it?

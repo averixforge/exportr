@@ -1,0 +1,64 @@
+﻿name: Bug report / Broken AI layout
+description: Report an export issue, formatting bug, or AI site layout change on ChatGPT, Claude, or Gemini.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! **Privacy reminder:** please do not paste private or sensitive conversations here. A public share link showing the issue (or a tiny dummy repro chat) is ideal.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: AI Platform
+      options:
+        - ChatGPT (chatgpt.com)
+        - Claude (claude.ai)
+        - Gemini (gemini.google.com)
+        - Multiple / All platforms
+    validations:
+      required: true
+  - type: dropdown
+    id: page_type
+    attributes:
+      label: Page Type
+      options:
+        - Private logged-in conversation
+        - Public share link
+        - Both / Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Export Format Affected
+      options:
+        - Markdown (.md)
+        - Vector PDF
+        - Word (.docx)
+        - Obsidian Markdown
+        - Standalone HTML
+        - Plain Text (.txt)
+        - JSON (.json)
+        - ZIP Bundle
+        - Context Handoff
+        - Side Panel / Floating Pill / Licensing
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened vs. what you expected?
+      placeholder: Example: A 4-column table in Gemini was missing the last row in Word (.docx).
+    validations:
+      required: true
+  - type: input
+    id: share_url
+    attributes:
+      label: Public share link to reproduce (optional, non-sensitive only)
+      placeholder: https://chatgpt.com/share/... or https://gemini.google.com/share/...
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & Exportr Version
+      placeholder: Chrome 131, Exportr 1.0.0, Windows 11 / macOS
