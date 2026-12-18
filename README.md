@@ -1,7 +1,8 @@
-﻿# Exportr — Universal AI Chat Exporter
+# Exportr — Universal AI Chat Exporter
 
 **Export ChatGPT, Claude & Gemini conversations to Vector PDF, Native Word (`.docx`), Markdown, Obsidian, HTML, JSON & ZIP — converted locally on your computer.**
 
+- **Install on Chrome (Free):** [Chrome Web Store](https://chromewebstore.google.com/detail/exportr-export-chatgpt-cl/jpgkjebkkigiffkcmokconoohlnlnkmo)
 - Website & Guides: [exportr.averixforge.com](https://exportr.averixforge.com)
 - Pricing: [Free forever · Pro $14.99 one-time](https://exportr.averixforge.com/pricing) (no subscription)
 - Privacy Policy: [exportr.averixforge.com/privacy](https://exportr.averixforge.com/privacy)

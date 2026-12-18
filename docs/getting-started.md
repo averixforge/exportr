@@ -1,7 +1,7 @@
-﻿# Getting Started with Exportr
+# Getting Started with Exportr
 
 ## 1. Install Exportr
-Install Exportr from the Chrome Web Store (Google Chrome, Brave, Edge, Arc, or other Chromium browsers with Manifest V3 Side Panel support).
+Install Exportr from the [Chrome Web Store](https://chromewebstore.google.com/detail/exportr-export-chatgpt-cl/jpgkjebkkigiffkcmokconoohlnlnkmo) (Google Chrome, Brave, Edge, Arc, or other Chromium browsers with Manifest V3 Side Panel support).
 
 ## 2. First-Run Privacy Disclosure
 1. Open any conversation on **ChatGPT** (`chatgpt.com` / `chat.openai.com`), **Claude** (`claude.ai`), or **Gemini** (`gemini.google.com`) — including public `/share/` links.
